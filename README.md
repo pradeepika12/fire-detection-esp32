@@ -9,7 +9,7 @@ Camera-only fire detection gives false alarms (orange or bright objects), and se
 - ESP32 development board
 - Flame sensor
 - LED and buzzer (active-low)
-- Webcam
+- Laptop Webcam
 - Python 3, OpenCV, NumPy, PySerial
 - Blynk IoT (remote alerts)
 
