@@ -29,6 +29,9 @@ Camera-only fire detection gives false alarms (orange or bright objects), and se
 6. If both are true, Python sends '1' to ESP32, which turns on the LED and buzzer and sends a Blynk notification.
 7. When the condition clears, Python sends '0' to turn them off.
 
+## Demo Video
+[Watch the demo video](demo.mp4)
+
 ## Setup
 1. Open esp32_fire_detection.ino and set your WiFi name, password and Blynk credentials (placeholders in code).
 2. Upload the code to ESP32 using Arduino IDE.
